@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primer proyecto</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background: #ddd;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 36px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 25px;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Proyecto Gabriel</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<div class="hero" id="inicio">
+    <h1>El programador de tus aplicaciones</h1>
+    <p>A por ello</p>
+    <a class="btn" href="https://wa.me/34600000000">Escríbenos por WhatsApp</a>
+</div>
+
+<section id="servicios">
+    <h2>Nuestros servicios</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Aplicaciones</h3>
+            <p>Crear una apliacion sencilla para ti o tu empresa</p>
+        </div>
+        <div class="card">
+            <h3>Mantenimiento</h3>
+            <p>Ofrecemos tambien mantenimiento continuo de la pagina</p>
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p><strong>Dirección:</strong> Calle Covadonga, 3</p>
+    <p><strong>Teléfono:</strong> 691 56 16 89</p>
+    <p><strong>Horario:</strong> Lunes a Domingo - 7:00 a 23:00</p>
+</section>
+
+<footer>
+    <p>© 2025 Proyecto - Gabriel García Marco</p>
+</footer>
+
+</body>
+</html>
